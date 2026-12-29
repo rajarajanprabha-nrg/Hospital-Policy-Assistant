@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+chroma_db/
+logs/
+output/*.joblib
+output/*.log
+uploaded_docs/
